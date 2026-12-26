@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AV Edam survivalrun//Kalender//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-14-zelhem@av-edam-survivalrun
+DTSTAMP:20261226T192218Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Survivalrun Zelhem
+LOCATION:Zelhem
+DESCRIPTION:5\,5 en 8\,5 km · vanaf 8 jaar\nInschrijven: https://www.uvpon
+ line.nl/uvponlineF/inschrijven/431\nKalender AV Edam: https://xubone.githu
+ b.io/av-edam-site/kalender.html
+URL:https://xubone.github.io/av-edam-site/kalender.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
